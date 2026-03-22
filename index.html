@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <div id="time"></div>
+    <style>
+        #time{
+        font-size: 370px;
+        color: #2c3e50;
+        text-align: center;
+        line-height:100vh;
+        }
+    </style>
+    <script>
+        setInterval(()=>{
+            document.getElementById('time').innerText = new Date().toLocaleTimeString()
+        },1000)
+    </script>
+</body>
+</html>
